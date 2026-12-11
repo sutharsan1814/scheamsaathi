@@ -1,0 +1,107 @@
+[
+  {
+    "id": "adw_post_matric_scholarship",
+    "is_sample": true,
+    "name_en": "Post-Matric Scholarship Scheme (Adi Dravidar & ST)",
+    "name_ta": "பள்ளி மேற்படிப்பு கல்வி உதவித்தொகை (ஆதிதிராவிடர் மற்றும் பழங்குடியினர்)",
+    "eligibility": {
+      "income_max": 250000,
+      "occupation_in": null,
+      "gender_in": null,
+      "age_min": null,
+      "age_max": null,
+      "district_in": null
+    },
+    "eligibility_rule_status": "sample_pending",
+    "benefit_en": "Tuition and maintenance assistance for eligible post-matric students; confirm community, course, and income conditions with the office.",
+    "documents": ["Aadhaar card", "Community certificate", "Income certificate", "Bonafide / institution certificate", "Bank passbook"],
+    "office": "District Adi Dravidar and Tribal Welfare Office / College",
+    "source_url": "https://www.tn.gov.in/",
+    "last_verified": null,
+    "verification_note": "Verify current community, course, income, and document requirements with the district office before applying."
+  },
+  {
+    "id": "adw_higher_ed_special_scholarship",
+    "is_sample": true,
+    "name_en": "Higher Education Special Scholarship (Hostel Students)",
+    "name_ta": "உயர்கல்வி சிறப்பு கல்வி உதவித்தொகை",
+    "eligibility": {
+      "income_max": 250000,
+      "occupation_in": null,
+      "gender_in": null,
+      "age_min": null,
+      "age_max": null,
+      "district_in": null
+    },
+    "eligibility_rule_status": "sample_pending",
+    "benefit_en": "Special scholarship for eligible higher-education students; confirm community, course, and hostel conditions with the office.",
+    "documents": ["Aadhaar card", "Community certificate", "Income certificate", "Hostel stay certificate", "Bank passbook"],
+    "office": "District Adi Dravidar and Tribal Welfare Office",
+    "source_url": "https://www.tn.gov.in/",
+    "last_verified": null,
+    "verification_note": "Verify current community, course, hostel, and document requirements with the district office before applying."
+  },
+  {
+    "id": "adw_iniya_illam_housing",
+    "is_sample": true,
+    "name_en": "Iniya Illam Adi Dravidar Housing Scheme",
+    "name_ta": "இனிய இல்லம் ஆதிதிராவிடர் வீட்டு வசதி திட்டம்",
+    "eligibility": {
+      "income_max": 300000,
+      "occupation_in": null,
+      "gender_in": null,
+      "age_min": null,
+      "age_max": null,
+      "district_in": null
+    },
+    "eligibility_rule_status": "sample_pending",
+    "benefit_en": "Housing construction support; confirm household, land-title, and scheme conditions with the office.",
+    "documents": ["Aadhaar card", "Community certificate", "Income certificate", "e-Patta / land proof", "Ration card"],
+    "office": "District Adi Dravidar and Tribal Welfare Office / Taluk Office",
+    "source_url": "https://www.tn.gov.in/",
+    "last_verified": null,
+    "verification_note": "Verify current community, land-title, income, and document requirements with the district office before applying."
+  },
+  {
+    "id": "adw_free_house_site_patta",
+    "is_sample": true,
+    "name_en": "Free House Site Patta Scheme (Adi Dravidar & ST)",
+    "name_ta": "இலவச வீட்டுமனைப் பட்டா திட்டம்",
+    "eligibility": {
+      "income_max": 100000,
+      "occupation_in": null,
+      "gender_in": null,
+      "age_min": null,
+      "age_max": null,
+      "district_in": null
+    },
+    "eligibility_rule_status": "sample_pending",
+    "benefit_en": "House-site patta assistance; confirm landlessness, community, and income conditions with the office.",
+    "documents": ["Aadhaar card", "Community certificate", "Income certificate", "Ration card"],
+    "office": "Taluk Office / District Adi Dravidar Welfare Office",
+    "source_url": "https://www.tn.gov.in/",
+    "last_verified": null,
+    "verification_note": "Verify current landlessness, community, income, and document requirements with the taluk or district office before applying."
+  },
+  {
+    "id": "sw_evr_maniammaiyar_marriage",
+    "is_sample": true,
+    "name_en": "E.V.R. Maniammaiyar Ninaivu Marriage Assistance Scheme",
+    "name_ta": "ஈ.வெ.ரா. மணியம்மையார் நினைவு திருமண நிதியுதவி திட்டம்",
+    "eligibility": {
+      "income_max": 250000,
+      "occupation_in": null,
+      "gender_in": null,
+      "age_min": null,
+      "age_max": null,
+      "district_in": null
+    },
+    "eligibility_rule_status": "sample_pending",
+    "benefit_en": "Marriage assistance for daughters of poor widows; confirm widow, age, education, and income conditions with the office.",
+    "documents": ["Aadhaar card", "Smart Ration Card", "Income certificate", "Age proof (Birth / TC / SSLC)", "Father death certificate", "Marriage invitation", "Bank passbook"],
+    "office": "District Social Welfare Officer (DSWO) / e-Sevai Centre",
+    "source_url": "https://www.tnesevai.tn.gov.in/",
+    "last_verified": null,
+    "verification_note": "Verify current widow, age, education, income, and document requirements with the District Social Welfare Officer before applying."
+  }
+]
